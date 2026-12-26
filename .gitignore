@@ -1,0 +1,25 @@
+# Java/JVM build output
+*.class
+out/
+bin/
+target/
+build/
+.gradle/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs and JVM crash artifacts
+*.log
+hs_err_pid*
+replay_pid*
+*.hprof
+*.jfr
+
+# OS files
+.DS_Store
+Thumbs.db
